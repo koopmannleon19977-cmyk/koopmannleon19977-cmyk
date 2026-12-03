@@ -6,6 +6,8 @@ Most of what I build starts as a script for my own setup, usually because someth
 
 A plugin for [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness). It adds model routes from your API keys or from subscription plans you already pay for, plus a `pool` route that fails over to the next model when one is rate limited, out of quota or down.
 
+<a href="https://github.com/koopmannleon19977-cmyk/dsh-unthrottle"><img src="https://raw.githubusercontent.com/koopmannleon19977-cmyk/dsh-unthrottle/main/docs/cockpit.png" alt="Unthrottle cockpit in DeepSeek Harness: one tile per provider with its route state, and a failover pool" width="720"></a>
+
 ```sh
 dsh plugin --profile <profile> add dsh-unthrottle
 ```
