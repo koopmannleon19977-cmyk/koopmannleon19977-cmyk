@@ -4,37 +4,11 @@ I build developer tools, automation and AI agents, usually because something ann
 
 ## Projects
 
-<table>
-<tr>
-<td width="33%" valign="top">
-
 ### [dsh-unthrottle](https://github.com/koopmannleon19977-cmyk/dsh-unthrottle)
 
 Turns the model plans and API keys you already pay for into routes for your coding agent, with a failover pool that switches models when one hits its quota.
 
 `JavaScript` · `MIT` · [![npm](https://img.shields.io/npm/v/dsh-unthrottle?style=flat-square&label=npm&color=2c5364)](https://www.npmjs.com/package/dsh-unthrottle)
-
-</td>
-<td width="33%" valign="top">
-
-### [pairgate](https://github.com/koopmannleon19977-cmyk/pairgate)
-
-Pair your phone with the coding agent on your own machine. One-time codes, revocable device cookies, and the launch token never leaves the PC.
-
-`JavaScript` · `MIT` · [![npm](https://img.shields.io/npm/v/pairgate?style=flat-square&label=npm&color=2c5364)](https://www.npmjs.com/package/pairgate)
-
-</td>
-<td width="33%" valign="top">
-
-### [nitrolane](https://github.com/koopmannleon19977-cmyk/nitrolane)
-
-Browser and Windows desktop automation for agents. Decision-model clicks at about 0.3 s, verified JSON results, and replays that need no model.
-
-`Python` · `MIT` · [![release](https://img.shields.io/github/v/release/koopmannleon19977-cmyk/nitrolane?style=flat-square&label=release&color=2c5364)](https://github.com/koopmannleon19977-cmyk/nitrolane/releases)
-
-</td>
-</tr>
-</table>
 
 ## Also working on
 
