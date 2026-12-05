@@ -17,11 +17,11 @@ JavaScript · MIT · [npm](https://www.npmjs.com/package/dsh-unthrottle) · [rel
 ## Latest releases
 
 <!-- releases:start -->
+- [dsh-unthrottle v1.8.0](https://github.com/koopmannleon19977-cmyk/dsh-unthrottle/releases/tag/v1.8.0) · 2026-12-04
 - [dsh-unthrottle v1.7.1](https://github.com/koopmannleon19977-cmyk/dsh-unthrottle/releases/tag/v1.7.1) · 2026-12-03
 - [dsh-unthrottle v1.7.0](https://github.com/koopmannleon19977-cmyk/dsh-unthrottle/releases/tag/v1.7.0) · 2026-12-03
 - [dsh-unthrottle v1.6.0](https://github.com/koopmannleon19977-cmyk/dsh-unthrottle/releases/tag/v1.6.0) · 2026-12-03
 - [dsh-unthrottle v1.5.0](https://github.com/koopmannleon19977-cmyk/dsh-unthrottle/releases/tag/v1.5.0) · 2026-12-03
-- [dsh-unthrottle v1.4.1](https://github.com/koopmannleon19977-cmyk/dsh-unthrottle/releases/tag/v1.4.1) · 2026-12-02
 <!-- releases:end -->
 
 ## Not public yet
